@@ -1,0 +1,41 @@
+{
+  "account_id": "metro_hvac",
+  "version_from": "v1",
+  "version_to": "v2",
+  "changes": [
+    {
+      "field": "services_supported",
+      "old_value": [
+        "Hvac"
+      ],
+      "new_value": [
+        "Electrical",
+        "Hvac"
+      ],
+      "reason": "Service list updated",
+      "timestamp": "2026-03-05T14:06:41.604289"
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "emergency",
+        "leak",
+        "urgent"
+      ],
+      "new_value": [
+        "emergency",
+        "leak",
+        "urgent",
+        "critical"
+      ],
+      "reason": "Emergency criteria clarified",
+      "timestamp": "2026-03-05T14:06:41.604306"
+    }
+  ],
+  "new_questions": [],
+  "resolved_questions": [
+    "Company name needs confirmation during onboarding",
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "generated_at": "2026-03-05T14:06:41.604326"
+}

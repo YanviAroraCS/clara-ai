@@ -1,0 +1,31 @@
+# Sample Onboarding Call Transcript 5: Guardian Fire Alarms
+
+Onboarding Specialist: Maria, let's configure Guardian Fire Alarms.
+
+Maria: Perfect timing.
+
+Onboarding Specialist: Business hours?
+
+Maria: Monday through Friday, 8:00 AM to 4:30 PM Eastern. But we have 24/7 monitoring for real emergencies.
+
+Onboarding Specialist: Address?
+
+Maria: 789 Ocean Drive, Miami, FL 33139.
+
+Onboarding Specialist: Emergency criteria.
+
+Maria: Fire alarm actively sounding with no known test scheduled, smoke detected by system, panel showing fire trouble or alarm activated. Low battery warnings and maintenance questions are NOT emergencies - take message only.
+
+Onboarding Specialist: Routing protocol.
+
+Maria: For confirmed emergencies: monitoring center dispatch at 305-555-1400. 45 second timeout, no retries - monitoring center always answers. Non-emergencies: take message, confirm next-day callback.
+
+Onboarding Specialist: System constraints?
+
+Maria: Two critical rules: First, always verify if alarm is a scheduled test before dispatching - ask "Is this a scheduled test or a real alarm?" Second, never create monitoring tickets for low battery chirps - those are maintenance calls for business hours only.
+
+Onboarding Specialist: Services?
+
+Maria: Fire alarm installation, testing, inspection, maintenance, monitoring, emergency repair. Commercial buildings only - residential callers get referred.
+
+Onboarding Specialist: Configuration locked. Clara v2 ready.

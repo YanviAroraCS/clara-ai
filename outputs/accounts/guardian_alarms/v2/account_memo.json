@@ -1,0 +1,60 @@
+{
+  "account_id": "guardian_alarms",
+  "company_name": "",
+  "version": "v2",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start_time": "8:00 AM",
+    "end_time": "4:30 PM",
+    "timezone": ""
+  },
+  "office_address": "00 AM to 4:30 PM East",
+  "services_supported": [
+    "Fire Protection",
+    "Alarm"
+  ],
+  "emergency_definition": [
+    "Fire alarm",
+    "fire alarm",
+    "fire",
+    "critical",
+    "Fire Alarm",
+    "emergency"
+  ],
+  "emergency_routing_rules": {
+    "contact_order": [
+      "dispatch"
+    ],
+    "phone_numbers": [],
+    "timeout_seconds": 45,
+    "retry_attempts": 1,
+    "fallback_action": "notify_dispatch"
+  },
+  "non_emergency_routing_rules": {
+    "handling_method": "take_message",
+    "available_hours": null,
+    "response_time_commitment": "within 24 hours"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 45,
+    "retry_attempts": 1,
+    "failure_message": "I apologize, but I am unable to connect you at this moment.",
+    "fallback_contacts": [
+      "dispatch"
+    ]
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [],
+  "notes": "Updated after onboarding call. Configuration confirmed.",
+  "created_at": "2026-03-05T14:05:43.466860",
+  "updated_at": "2026-03-05T14:06:41.525605",
+  "source": "onboarding_call"
+}

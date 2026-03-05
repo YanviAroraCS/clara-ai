@@ -1,0 +1,66 @@
+{
+  "account_id": "acme_fire",
+  "version_from": "v1",
+  "version_to": "v2",
+  "changes": [
+    {
+      "field": "company_name",
+      "old_value": "Mike from Acme",
+      "new_value": "important - Clara should NEVER create",
+      "reason": "Confirmed during onboarding",
+      "timestamp": "2026-03-05T14:06:41.503427"
+    },
+    {
+      "field": "business_hours.time",
+      "old_value": "8:00 AM-5:00 PM",
+      "new_value": "7:00 AM-6:00 PM",
+      "reason": "Confirmed exact hours",
+      "timestamp": "2026-03-05T14:06:41.503440"
+    },
+    {
+      "field": "emergency_routing.phone_numbers",
+      "old_value": [],
+      "new_value": [
+        "214-555-0100",
+        "214-555-0200",
+        "214-555-0300",
+        "214-555-0400",
+        "214-555-0500"
+      ],
+      "reason": "Emergency contacts confirmed",
+      "timestamp": "2026-03-05T14:06:41.503448"
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "emergency",
+        "fire",
+        "basically anything with water flowing - sprinkler leaks",
+        "water flowing",
+        "sprinkler leak",
+        "fire alarm"
+      ],
+      "new_value": [
+        "extinguisher discharge",
+        "leak",
+        "alarm triggered",
+        "fire alarm",
+        "Fire alarm",
+        "fire",
+        "Sprinkler leak",
+        "critical",
+        "basically anything with water flowing - sprinkler leaks",
+        "sprinkler leak",
+        "emergency",
+        "water flowing"
+      ],
+      "reason": "Emergency criteria clarified",
+      "timestamp": "2026-03-05T14:06:41.503461"
+    }
+  ],
+  "new_questions": [],
+  "resolved_questions": [
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "generated_at": "2026-03-05T14:06:41.503477"
+}

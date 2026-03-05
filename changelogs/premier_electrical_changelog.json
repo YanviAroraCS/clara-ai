@@ -1,0 +1,22 @@
+{
+  "account_id": "premier_electrical",
+  "version_from": "v1",
+  "version_to": "v2",
+  "changes": [
+    {
+      "field": "emergency_routing.phone_numbers",
+      "old_value": [],
+      "new_value": [
+        "512-555-1300"
+      ],
+      "reason": "Emergency contacts confirmed",
+      "timestamp": "2026-03-05T14:06:41.680717"
+    }
+  ],
+  "new_questions": [],
+  "resolved_questions": [
+    "Company name needs confirmation during onboarding",
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "generated_at": "2026-03-05T14:06:41.680737"
+}

@@ -1,0 +1,35 @@
+# Sample Demo Call Transcript 1: Acme Fire Protection
+
+Sales Rep: Good morning! Thanks for joining the demo today. Can you tell me a bit about your company?
+
+Client: Sure, this is Mike from Acme Fire Protection. We're a fire protection company based in Dallas, Texas. We handle fire alarm systems, sprinkler installation, and inspections.
+
+Sales Rep: Great to meet you, Mike. What are some of the challenges you're facing with your current call handling?
+
+Client: Well, we get a lot of emergency calls after hours - sprinkler leaks, alarm malfunctions. Right now they all go to my cell phone and I'm missing a lot of them. We need a better system for routing emergencies to the right person.
+
+Sales Rep: That sounds frustrating. How do you currently define an emergency versus a non-emergency call?
+
+Client: Emergencies are basically anything with water flowing - sprinkler leaks, broken heads, or if a fire alarm is triggered and needs immediate attention. Non-emergencies would be like scheduling an inspection or asking about a quote.
+
+Sales Rep: Got it. And what are your business hours?
+
+Client: We're open Monday through Friday, 8 AM to 5 PM Central Time. But emergencies can happen anytime.
+
+Sales Rep: Perfect. For after-hours emergencies, who should be contacted first?
+
+Client: For true emergencies, it should go to our on-call technician. We have a rotating schedule. If they don't answer, it should escalate to our phone tree - that has me and our operations manager.
+
+Sales Rep: And if the transfer fails, what would you prefer Clara to do?
+
+Client: She should take the message and make sure dispatch knows. We use ServiceTrade for our work orders, so if she could log it there that would be great.
+
+Sales Rep: What about non-emergency after-hours calls?
+
+Client: Just take a message and we'll call them back the next business day. No need to wake anyone up for a quote request.
+
+Sales Rep: Any specific instructions for Clara about your services or business?
+
+Client: I think that covers the main stuff. We're at 123 Main Street in Dallas if anyone asks. And obviously don't create any work orders for just quotes - only for actual service calls.
+
+Sales Rep: Excellent. Let me show you how Clara would handle a sample call...

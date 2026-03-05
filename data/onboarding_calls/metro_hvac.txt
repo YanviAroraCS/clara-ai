@@ -1,0 +1,35 @@
+# Sample Onboarding Call Transcript 3: Metro HVAC Solutions
+
+Onboarding Specialist: Hi Jake, let's configure Clara for Metro HVAC.
+
+Jake: Ready when you are.
+
+Onboarding Specialist: Business hours first.
+
+Jake: Monday through Friday, 6:00 AM to 4:00 PM Central. But for emergencies, we're on-call 24/7.
+
+Onboarding Specialist: Address?
+
+Jake: 890 Industrial Blvd, Chicago, IL 60608.
+
+Onboarding Specialist: Emergency criteria - be specific.
+
+Jake: Complete HVAC failure when building temp drops below 40°F or rises above 85°F. Refrigerant leaks. Any safety hazard like gas smell or electrical issues. Routine maintenance never qualifies.
+
+Onboarding Specialist: Emergency routing details.
+
+Jake: On-call tech at 312-555-0900. 90 second timeout, one retry. If no answer, escalate to operations manager at 312-555-1000. Final fallback: take message, promise 30-minute callback, notify dispatch.
+
+Onboarding Specialist: Non-emergency handling?
+
+Jake: Take message, confirm callback during business hours. No transfers needed.
+
+Onboarding Specialist: System constraints?
+
+Jake: Two critical rules: First, never create work orders in ServiceTrade for quotes - only actual service calls. Second, never promise specific arrival times - always say "as soon as possible" for emergencies and "next available appointment" for non-urgent.
+
+Onboarding Specialist: Services to capture?
+
+Jake: Commercial HVAC installation, repair, maintenance, refrigeration, and emergency service. Residential is handled by a different division - if residential caller, transfer to main line.
+
+Onboarding Specialist: Configuration locked. Clara v2 ready for deployment.

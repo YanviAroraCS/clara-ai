@@ -1,0 +1,35 @@
+# Sample Onboarding Call Transcript 4: Premier Electrical
+
+Onboarding Specialist: David, let's finalize Premier Electrical's Clara setup.
+
+David: Let's do it.
+
+Onboarding Specialist: Business hours?
+
+David: Monday through Friday, 7:00 AM to 5:00 PM Central. Saturday 8:00 AM to 12:00 PM for emergencies only. Closed Sunday.
+
+Onboarding Specialist: Address?
+
+David: 2345 Commerce Street, Austin, TX 78701.
+
+Onboarding Specialist: Emergency definition - be specific.
+
+David: Complete power loss to critical systems, electrical fire or smoke, exposed live wires, electrical panels sparking, any safety hazard. Safety always comes first - if unsure, escalate.
+
+Onboarding Specialist: Routing protocol.
+
+David: On-call electrician at 512-555-1100. 60 second timeout, one retry. Then project manager at 512-555-1200. Final fallback: take detailed message, send emergency text to all supervisors at 512-555-1300.
+
+Onboarding Specialist: Non-emergency handling?
+
+David: Take message, confirm callback during business hours. For quotes, collect project details and timeline.
+
+Onboarding Specialist: Constraints?
+
+David: Three rules: First, never quote prices over phone - always say "we'll provide written estimate." Second, commercial and industrial only - if residential caller, politely decline and refer to our partner company. Third, if caller mentions any safety hazard, escalate immediately regardless of other details.
+
+Onboarding Specialist: Services?
+
+David: Commercial electrical installation, repair, maintenance, panel upgrades, emergency service, safety inspections.
+
+Onboarding Specialist: Configuration complete. Clara v2 deploying.

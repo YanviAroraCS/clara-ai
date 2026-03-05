@@ -1,0 +1,61 @@
+{
+  "account_id": "guardian_alarms",
+  "company_name": "",
+  "version": "v1",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start_time": "8:00 AM",
+    "end_time": "4:30 PM",
+    "timezone": "Eastern"
+  },
+  "office_address": "8 AM to 4:30 PM East",
+  "services_supported": [
+    "Fire Protection",
+    "Alarm"
+  ],
+  "emergency_definition": [
+    "emergency",
+    "Fire Alarm",
+    "fire",
+    "Fire alarm",
+    "fire alarm"
+  ],
+  "emergency_routing_rules": {
+    "contact_order": [
+      "dispatch"
+    ],
+    "phone_numbers": [],
+    "timeout_seconds": 60,
+    "retry_attempts": 1,
+    "fallback_action": "notify_dispatch"
+  },
+  "non_emergency_routing_rules": {
+    "handling_method": "take_message",
+    "response_time_commitment": "within 24 hours"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retry_attempts": 1,
+    "failure_message": "I apologize, but I am unable to connect you at this moment.",
+    "fallback_contacts": [
+      "dispatch"
+    ]
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Company name needs confirmation during onboarding",
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "notes": "Preliminary configuration from demo call. Requires onboarding confirmation.",
+  "created_at": "2026-03-05T14:05:43.466860",
+  "updated_at": "2026-03-05T14:05:43.466870",
+  "source": "demo_call"
+}

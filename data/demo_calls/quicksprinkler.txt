@@ -1,0 +1,25 @@
+# Sample Demo Call Transcript 2: QuickSprinkler Services
+
+Sales Rep: Hi there, thanks for taking the demo. Can you tell me about your business?
+
+Client: This is Sarah from QuickSprinkler Services. We do commercial and residential sprinkler installation and repair in Phoenix, Arizona.
+
+Sales Rep: Great, Sarah. What are your current pain points with phone handling?
+
+Client: We're missing a lot of after-hours emergency calls. Customers get voicemail and hang up. We need someone to answer 24/7 and decide if it's urgent or can wait.
+
+Sales Rep: How do you define an emergency currently?
+
+Client: Anything with active water flow, fire alarm triggered, or if a building's suppression system is compromised. Quotes and scheduling are never emergencies.
+
+Sales Rep: What are your operating hours?
+
+Client: Monday through Friday, 7:30 AM to 4:30 PM Mountain Time.
+
+Sales Rep: For after-hours emergencies, who should be contacted?
+
+Client: First the on-call tech, then if no answer in 45 seconds, try our supervisor. If still no answer, take message and text me immediately.
+
+Sales Rep: Any specific instructions for the AI?
+
+Client: Keep it simple and professional. Don't promise specific response times. And we don't do fire alarms, just sprinklers.

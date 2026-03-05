@@ -1,0 +1,59 @@
+# Sample Onboarding Call Transcript 1: Acme Fire Protection
+
+Onboarding Specialist: Hi Mike, congratulations on choosing Clara! I'm here to walk through the onboarding and finalize all the details for your AI agent. Let's get your configuration locked in.
+
+Mike: Thanks, looking forward to getting this set up properly.
+
+Onboarding Specialist: Perfect. First, let's confirm your exact business hours for the system.
+
+Mike: We're actually open Monday through Friday, 7 AM to 6 PM Central Time. We extended our hours since the demo.
+
+Onboarding Specialist: Noted - updating from 8-5 to 7-6. And your timezone is Central, confirmed. What's your office address?
+
+Mike: 123 Main Street, Dallas, Texas 75201.
+
+Onboarding Specialist: Great. Now for emergency handling - this is critical. What exactly constitutes an emergency that needs immediate after-hours attention?
+
+Mike: Okay, specifically: any sprinkler leak with water flowing, fire alarm triggered and sounding, broken sprinkler heads with water discharge, fire extinguisher discharge that needs recharge, and any fire suppression system that's been activated. If there's water flowing or an alarm going off, that's an emergency.
+
+Onboarding Specialist: Clear criteria. And for these emergencies, what's the exact routing?
+
+Mike: First try the on-call technician at 214-555-0100. If no answer after 60 seconds, retry once, then transfer to the emergency phone tree. The tree has me at 214-555-0200, our ops manager Sarah at 214-555-0300, and our backup supervisor at 214-555-0400.
+
+Onboarding Specialist: Got it. Transfer timeout is 60 seconds, one retry, then escalate to phone tree. And if the phone tree fails?
+
+Mike: Clara should apologize, take complete details, and notify dispatch immediately. Dispatch number is 214-555-0500. They handle the ServiceTrade system, so they need to create the emergency ticket manually.
+
+Onboarding Specialist: Understood. Important note - Clara won't mention ServiceTrade or any system to the caller, but dispatch will handle that internally.
+
+Mike: Right, exactly.
+
+Onboarding Specialist: For non-emergency after-hours calls, how should Clara handle them?
+
+Mike: Take the message, confirm we'll call back during business hours, collect name, number, service needed, and preferred callback time. No transfer needed.
+
+Onboarding Specialist: What about your service integration with ServiceTrade? Any constraints Clara needs to know about?
+
+Mike: Yes - and this is important - Clara should NEVER create sprinkler system work orders in ServiceTrade directly. All sprinkler jobs must go through dispatch first because they need to verify technician availability. Fire alarm service calls can be logged, but sprinkler jobs absolutely must go through dispatch.
+
+Onboarding Specialist: Critical constraint noted: never create sprinkler jobs in ServiceTrade, always route through dispatch. What services does Clara need to know you offer?
+
+Mike: Fire alarm installation and service, sprinkler system installation and repair, fire extinguisher inspection and recharge, annual inspections for both alarms and sprinklers, backflow testing, and emergency repair services for all of the above.
+
+Onboarding Specialist: Excellent. Any other specific instructions for Clara about your workflow?
+
+Mike: I think that's everything. During business hours, regular calls can go to our main line, but Clara should handle the initial screening for all calls and transfer appropriately.
+
+Onboarding Specialist: Perfect. Let me summarize what we've configured:
+- Business: Acme Fire Protection
+- Hours: Monday-Friday, 7 AM - 6 PM Central Time
+- Address: 123 Main Street, Dallas, TX 75201
+- Services: Fire alarm, sprinkler, extinguisher, inspections, backflow, emergency repair
+- Emergencies: Sprinkler leaks, alarms triggered, broken heads, extinguisher discharge, suppression activation
+- Emergency routing: On-call 214-555-0100 (60s timeout, 1 retry) → Phone tree (214-555-0200, 214-555-0300, 214-555-0400)
+- Fallback: Take message, notify dispatch at 214-555-0500
+- Constraint: Never create sprinkler jobs in ServiceTrade
+
+Mike: That's exactly right.
+
+Onboarding Specialist: Great! Your Clara agent v2 is now configured and ready to deploy. You'll receive the final specs shortly.

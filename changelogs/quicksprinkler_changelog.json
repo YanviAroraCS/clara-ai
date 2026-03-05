@@ -1,0 +1,32 @@
+{
+  "account_id": "quicksprinkler",
+  "version_from": "v1",
+  "version_to": "v2",
+  "changes": [
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "emergency",
+        "fire",
+        "urgent",
+        "fire alarm",
+        "alarm triggered"
+      ],
+      "new_value": [
+        "alarm triggered",
+        "fire alarm",
+        "fire",
+        "quotes",
+        "emergency",
+        "urgent"
+      ],
+      "reason": "Emergency criteria clarified",
+      "timestamp": "2026-03-05T14:06:41.737627"
+    }
+  ],
+  "new_questions": [],
+  "resolved_questions": [
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "generated_at": "2026-03-05T14:06:41.737645"
+}

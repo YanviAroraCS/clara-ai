@@ -1,0 +1,40 @@
+{
+  "account_id": "guardian_alarms",
+  "version_from": "v1",
+  "version_to": "v2",
+  "changes": [
+    {
+      "field": "emergency_routing.timeout",
+      "old_value": 60,
+      "new_value": 45,
+      "reason": "Transfer timeout specified",
+      "timestamp": "2026-03-05T14:06:41.525681"
+    },
+    {
+      "field": "emergency_definition",
+      "old_value": [
+        "emergency",
+        "Fire Alarm",
+        "fire",
+        "Fire alarm",
+        "fire alarm"
+      ],
+      "new_value": [
+        "Fire alarm",
+        "fire alarm",
+        "fire",
+        "critical",
+        "Fire Alarm",
+        "emergency"
+      ],
+      "reason": "Emergency criteria clarified",
+      "timestamp": "2026-03-05T14:06:41.525700"
+    }
+  ],
+  "new_questions": [],
+  "resolved_questions": [
+    "Company name needs confirmation during onboarding",
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "generated_at": "2026-03-05T14:06:41.525721"
+}

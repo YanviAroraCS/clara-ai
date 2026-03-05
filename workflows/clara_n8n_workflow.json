@@ -1,0 +1,115 @@
+{
+  "name": "Clara AI - Onboarding Automation",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "demo-webhook",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "name": "Demo Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "position": [250, 300],
+      "webhookId": "demo-trigger"
+    },
+    {
+      "parameters": {
+        "path": "onboarding-webhook",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "name": "Onboarding Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "position": [250, 500],
+      "webhookId": "onboarding-trigger"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Parse incoming data\nconst body = $input.first().json.body;\n\nreturn {\n  json: {\n    account_id: body.account_id || body.filename,\n    transcript: body.transcript || body.text,\n    call_type: body.call_type || 'demo'\n  }\n};"
+      },
+      "name": "Parse Input",
+      "type": "n8n-nodes-base.code",
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Parse onboarding input\nconst body = $input.first().json.body;\n\nreturn {\n  json: {\n    account_id: body.account_id,\n    transcript: body.transcript,\n    has_v1: body.has_v1 || true\n  }\n};"
+      },
+      "name": "Parse Onboarding",
+      "type": "n8n-nodes-base.code",
+      "position": [450, 500]
+    },
+    {
+      "parameters": {
+        "command": "=python {{$env.CLARA_SCRIPT_PATH}}/main.py demo {{$json.transcript_file}} --account {{$json.account_id}}",
+        "cwd": "={{$env.CLARA_PROJECT_PATH}}"
+      },
+      "name": "Run Demo Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "position": [650, 300]
+    },
+    {
+      "parameters": {
+        "command": "=python {{$env.CLARA_SCRIPT_PATH}}/main.py onboard {{$json.transcript_file}} --account {{$json.account_id}}",
+        "cwd": "={{$env.CLARA_PROJECT_PATH}}"
+      },
+      "name": "Run Onboarding Pipeline",
+      "type": "n8n-nodes-base.executeCommand",
+      "position": [650, 500]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Format demo output\nconst result = $input.first().json;\n\nreturn {\n  json: {\n    status: 'success',\n    account_id: result.account_id,\n    version: 'v1',\n    files: {\n      account_memo: result.account_memo_path,\n      agent_spec: result.agent_spec_path\n    },\n    open_questions: result.questions_or_unknowns || [],\n    next_step: 'Wait for onboarding call to generate v2'\n  }\n};"
+      },
+      "name": "Format Demo Output",
+      "type": "n8n-nodes-base.code",
+      "position": [850, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Format onboarding output\nconst result = $input.first().json;\n\nreturn {\n  json: {\n    status: 'success',\n    account_id: result.account_id,\n    version: 'v2',\n    files: {\n      account_memo: result.account_memo_path,\n      agent_spec: result.agent_spec_path,\n      changelog: result.changelog_path\n    },\n    changes_count: result.changes_count,\n    resolved_questions: result.resolved_questions || [],\n    new_questions: result.new_questions || [],\n    ready_for_deployment: true\n  }\n};"
+      },
+      "name": "Format Onboarding Output",
+      "type": "n8n-nodes-base.code",
+      "position": [850, 500]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "json": "={{$json}}"
+      },
+      "name": "Respond to Webhook",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "position": [1050, 400]
+    }
+  ],
+  "connections": {
+    "Demo Webhook": {
+      "main": [[{"node": "Parse Input", "type": "main", "index": 0}]]
+    },
+    "Parse Input": {
+      "main": [[{"node": "Run Demo Pipeline", "type": "main", "index": 0}]]
+    },
+    "Run Demo Pipeline": {
+      "main": [[{"node": "Format Demo Output", "type": "main", "index": 0}]]
+    },
+    "Format Demo Output": {
+      "main": [[{"node": "Respond to Webhook", "type": "main", "index": 0}]]
+    },
+    "Onboarding Webhook": {
+      "main": [[{"node": "Parse Onboarding", "type": "main", "index": 0}]]
+    },
+    "Parse Onboarding": {
+      "main": [[{"node": "Run Onboarding Pipeline", "type": "main", "index": 0}]]
+    },
+    "Run Onboarding Pipeline": {
+      "main": [[{"node": "Format Onboarding Output", "type": "main", "index": 0}]]
+    },
+    "Format Onboarding Output": {
+      "main": [[{"node": "Respond to Webhook", "type": "main", "index": 0}]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

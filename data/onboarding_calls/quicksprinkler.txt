@@ -1,0 +1,31 @@
+# Sample Onboarding Call Transcript 2: QuickSprinkler Services
+
+Onboarding Specialist: Hi Sarah, let's get QuickSprinkler configured. Starting with your business hours.
+
+Sarah: We're open Monday through Friday, 7:30 AM to 4:30 PM Mountain Time.
+
+Onboarding Specialist: Confirmed. And your address?
+
+Sarah: 4567 East Cactus Road, Phoenix, AZ 85032.
+
+Onboarding Specialist: Emergency definition - what's urgent?
+
+Sarah: Active water flow from any sprinkler, broken sprinkler head spraying water, fire alarm panel showing sprinkler trouble, or a complete system failure. Non-emergency is quotes, inspections, maintenance.
+
+Onboarding Specialist: Routing for emergencies?
+
+Sarah: On-call tech at 602-555-0600. 45 second timeout, one retry. Then supervisor at 602-555-0700. If no answer, take message and text dispatch at 602-555-0800.
+
+Onboarding Specialist: Non-emergency handling?
+
+Sarah: Take message, confirm callback during business hours. No transfers for non-urgent calls.
+
+Onboarding Specialist: Any constraints or special instructions?
+
+Sarah: We're sprinkler-only, no fire alarms. Never tell callers exact arrival times - always say "as soon as possible" for emergencies. And we're closed weekends completely.
+
+Onboarding Specialist: Got it. Services: sprinkler installation, repair, inspection. Constraint: no arrival time promises.
+
+Sarah: Exactly.
+
+Onboarding Specialist: Configuration complete. Clara v2 will be ready shortly.

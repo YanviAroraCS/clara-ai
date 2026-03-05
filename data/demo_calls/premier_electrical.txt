@@ -1,0 +1,25 @@
+# Sample Demo Call Transcript 4: Premier Electrical
+
+Sales Rep: Welcome! Tell me about Premier Electrical.
+
+Client: Hi, I'm David from Premier Electrical Services in Austin, Texas. We do commercial and industrial electrical work.
+
+Sales Rep: What challenges are you facing with calls?
+
+Client: We get a lot of power outage calls, some are emergencies, some aren't. We need better filtering so my team isn't chasing non-urgent stuff at midnight.
+
+Sales Rep: Define an electrical emergency.
+
+Client: Power outage affecting critical systems, electrical fire, exposed live wires, or any sparking/smoke. Scheduled work and quotes aren't emergencies.
+
+Sales Rep: Your hours?
+
+Client: Monday through Friday, 7 AM to 5 PM. Sometimes Saturday 8 to noon for emergencies only.
+
+Sales Rep: After-hours routing?
+
+Client: On-call electrician first. If no answer in 60 seconds, try our project manager. If still nothing, take message and send emergency text blast to all supervisors.
+
+Sales Rep: Special instructions?
+
+Client: We're electrical only, no plumbing or HVAC. And be careful about electrical safety - if caller mentions sparks or smoke, treat as emergency even if they're unsure.

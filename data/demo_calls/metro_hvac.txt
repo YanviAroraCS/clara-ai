@@ -1,0 +1,29 @@
+# Sample Demo Call Transcript 3: Metro HVAC Solutions
+
+Sales Rep: Thanks for joining today. Tell me about Metro HVAC.
+
+Client: I'm Jake, operations manager at Metro HVAC Solutions in Chicago. We do commercial heating, cooling, and ventilation systems.
+
+Sales Rep: What call handling issues are you facing?
+
+Client: Our biggest problem is after-hours HVAC emergencies - buildings without heat in winter or AC in summer. Right now customers call the main line, get voicemail, and get frustrated.
+
+Sales Rep: How do you define an HVAC emergency?
+
+Client: Complete system failure when temperature is below 40°F or above 85°F in the building, or any refrigerant leak. Filter changes and tune-ups aren't emergencies.
+
+Sales Rep: Business hours?
+
+Client: Monday through Friday, 6 AM to 4 PM Central Time.
+
+Sales Rep: Emergency routing?
+
+Client: We have an on-call rotation. Call should go to whoever is on-call. If no answer after 90 seconds, escalate to me.
+
+Sales Rep: What should happen if no one answers at all?
+
+Client: Take detailed message and promise callback within 30 minutes for true emergencies.
+
+Sales Rep: Any integration needs?
+
+Client: We use ServiceTrade. Would be great if urgent calls create tickets automatically, but not quotes.

@@ -1,0 +1,58 @@
+{
+  "account_id": "metro_hvac",
+  "company_name": "",
+  "version": "v1",
+  "business_hours": {
+    "days": [
+      "monday",
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "start_time": "6:00 AM",
+    "end_time": "4:00 PM",
+    "timezone": "Central"
+  },
+  "office_address": "",
+  "services_supported": [
+    "Hvac"
+  ],
+  "emergency_definition": [
+    "emergency",
+    "leak",
+    "urgent"
+  ],
+  "emergency_routing_rules": {
+    "contact_order": [
+      "on-call technician"
+    ],
+    "phone_numbers": [],
+    "timeout_seconds": 90,
+    "retry_attempts": 1,
+    "fallback_action": "notify_dispatch"
+  },
+  "non_emergency_routing_rules": {
+    "handling_method": "take_message",
+    "response_time_commitment": "within 24 hours"
+  },
+  "call_transfer_rules": {
+    "timeout_seconds": 60,
+    "retry_attempts": 1,
+    "failure_message": "I apologize, but I am unable to connect you at this moment.",
+    "fallback_contacts": [
+      "dispatch"
+    ]
+  },
+  "integration_constraints": [],
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "Company name needs confirmation during onboarding",
+    "Emergency contact numbers needed for after-hours routing"
+  ],
+  "notes": "Preliminary configuration from demo call. Requires onboarding confirmation.",
+  "created_at": "2026-03-05T14:05:43.516651",
+  "updated_at": "2026-03-05T14:05:43.516666",
+  "source": "demo_call"
+}

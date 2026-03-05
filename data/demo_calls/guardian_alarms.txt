@@ -1,0 +1,29 @@
+# Sample Demo Call Transcript 5: Guardian Fire Alarms
+
+Sales Rep: Hi! Thanks for the demo request. Tell me about Guardian Fire Alarms.
+
+Client: I'm Maria from Guardian Fire Alarms in Miami. We specialize in fire alarm systems for commercial buildings.
+
+Sales Rep: What call handling problems do you have?
+
+Client: We get calls at all hours about alarm beeping, false alarms, system tests. Many aren't real emergencies. We need filtering.
+
+Sales Rep: Define an emergency.
+
+Client: Fire alarm actively sounding, smoke detected, or panel showing fire trouble. Low battery chirps and maintenance questions aren't emergencies.
+
+Sales Rep: Hours?
+
+Client: Monday through Friday, 8 AM to 4:30 PM Eastern Time.
+
+Sales Rep: After-hours routing?
+
+Client: True emergencies go to our 24/7 monitoring center. Non-emergencies take message for next day.
+
+Sales Rep: Integration?
+
+Client: We use a monitoring dispatch system. Real alarms need to be dispatched immediately.
+
+Sales Rep: Any constraints?
+
+Client: Make sure to verify if it's a real fire alarm or just a maintenance issue before escalating.
